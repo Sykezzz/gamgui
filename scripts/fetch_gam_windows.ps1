@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$Tag = "v7.53.01"
+    [string]$Tag = "v7.54.00"
 )
 
 $ErrorActionPreference = "Stop"
