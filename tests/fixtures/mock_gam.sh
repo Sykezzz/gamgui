@@ -11,7 +11,7 @@ set -eu
 
 case "${1:-}" in
   version)
-    echo "GAM 7.56.01 - mock"
+    echo "GAM 7.56.02 - mock"
     exit 0
     ;;
   MOCKFAIL)
